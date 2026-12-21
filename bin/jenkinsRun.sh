@@ -111,7 +111,7 @@ $(tput setaf 5)${AUTHOR} $(tput setaf 6)https://thatsthespir.it/${LINK}${C_OFF}"
 function branches() {
   local BRANCHES_RAW=$( getAvailableBranches )
   local GIT_BRANCH=$(git rev-parse --abbrev-ref HEAD 2>/dev/null)
-  local BRANCHES_COLORED=$(grep -C 100 --color=always -E "${GIT_BRANCH}|master" <<< "${BRANCHES_RAW[@]}")
+  local BRANCHES_COLORED=$(grep -C 100 --color=always -E "${GIT_BRANCH}|main" <<< "${BRANCHES_RAW[@]}")
   if [[ -z "$BRANCHES_COLORED" ]]; then
     BRANCHES_COLORED="${BRANCHES_RAW[@]}" #all without highlight: local 'only' branch.
   fi
