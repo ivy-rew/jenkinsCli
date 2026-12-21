@@ -4,7 +4,7 @@ DIR="$( cd "$( dirname "${BASH_SOURCE}" )" && pwd )"
 
 source $DIR/jenkinsGet.sh
 
-BRANCH=master
+BRANCH=main
 if [ ! -z "$1" ]
   then
     BRANCH=$1
